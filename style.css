@@ -23,7 +23,8 @@
 .btn1{
     display: flex;
     justify-content: space-between;
-    width: 300px;
+    width: 325px;
+    /* width: 100%; */
     font-size: 15px;
     font-weight: 600;
     color: rgb(70, 69, 69);
@@ -51,7 +52,8 @@ p{
 }
 
 .inputtag{
-    width: 300px;
+    width: 310px;
+    /* width: 100%; */
     border-radius: 7px;
     border: 2px solid rgb(243, 239, 239);
     background-color: #fff;
@@ -64,7 +66,8 @@ p{
 }
 
 .btn2{
-    width: 300px;
+    width: 330px;
+    width: 100%;
     /* font-size: 15px; */
     font-weight: 700;
     margin-top: 10px;
@@ -96,10 +99,10 @@ a{
 img{
     height: 15px;
     width: 15px;
-    padding-left: 10px;
+    padding-left: 15px;
 }
 .signup{
-    padding-right: 100px;
+    padding-right: 90px;
     
 }
 
@@ -107,7 +110,8 @@ img{
     margin-top: 10px;
 }
 .line{
-    width: 300px;
+    /* width: 325px; */
+    width: 100%;
     height: 2px;
     background-color: rgb(239, 243, 243);
     margin-top: 20px;
@@ -135,6 +139,7 @@ img{
     justify-content: center;
     align-items: center;
         width: 325px;
+        /* width: 100%; */
     border-radius: 7px;
     border: 2px solid rgb(243, 239, 239);
     background-color: #fff;
@@ -145,10 +150,23 @@ img{
 }
 
 .in{
-    width: 255px;
+    /* width: 255px; */
+    width: 100%;
     border: none;
     border-radius: 5px;
     border: 0px solid rgb(243, 239, 239);
     outline: none;
     font-size: 16px;
+}
+.btn1:hover{
+    background-color: rgb(223, 228, 228);
+    transition: 0.5s;
+}
+.btn2:hover{
+    background-color: rgb(137, 141, 141);
+    transition: 0.3s;
+}
+
+.eyeicon{
+    padding-left: 50px;
 }
